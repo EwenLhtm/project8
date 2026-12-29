@@ -24,6 +24,8 @@ echo ">>> TESTS ANGULAR"
 
 cd "$ROOT_DIR/appAngular" || exit 1
 
+npm ci
+
 if npm test; then
     echo "Angular : SUCCESS"
 else
