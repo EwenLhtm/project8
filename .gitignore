@@ -1,0 +1,86 @@
+# appAngular
+
+# Compiled output
+/appAngular/dist
+/appAngular/tmp
+/appAngular/out-tsc
+/appAngular/bazel-out
+
+# Node
+/appAngular/node_modules
+/appAngular/npm-debug.log
+/appAngular/yarn-error.log
+
+# IDEs and editors
+/appAngular/.idea/
+/appAngular/.project
+/appAngular/.classpath
+/appAngular/.c9/
+/appAngular/*.launch
+/appAngular/.settings/
+/appAngular/*.sublime-workspace
+
+# Visual Studio Code
+/appAngular/.vscode/*
+/appAngular/!.vscode/settings.json
+/appAngular/!.vscode/tasks.json
+/appAngular/!.vscode/launch.json
+/appAngular/!.vscode/extensions.json
+/appAngular/.history/*
+
+# Miscellaneous
+/appAngular/.angular/cache
+/appAngular/.sass-cache/
+/appAngular/connect.lock
+/appAngular/coverage
+/appAngular/libpeerconnection.log
+/appAngular/testem.log
+/appAngular/typings
+
+# System files
+/appAngular/.DS_Store
+/appAngular/Thumbs.db
+
+# AppJava
+
+/appJava/HELP.md
+/appJava/.gradle
+/appJava/build/
+/appJava/!gradle/wrapper/gradle-wrapper.jar
+/appJava/!**/src/main/**/build/
+/appJava/!**/src/test/**/build/
+
+### STS ###
+/appJava/.apt_generated
+/appJava/.classpath
+/appJava/.factorypath
+/appJava/.project
+/appJava/.settings
+/appJava/.springBeans
+/appJava/.sts4-cache
+/appJava/bin/
+/appJava/!**/src/main/**/bin/
+/appJava/!**/src/test/**/bin/
+
+### IntelliJ IDEA ###
+/appJava/.idea
+/appJava/*.iws
+/appJava/*.iml
+/appJava/*.ipr
+/appJava/out/
+/appJava/!**/src/main/**/out/
+/appJava/!**/src/test/**/out/
+
+### NetBeans ###
+/appJava/nbproject/private/
+/appJava/nbbuild/
+/appJava/dist/
+/appJava/nbdist/
+/appJava/.nb-gradle/
+
+### VS Code ###
+/appJava/.vscode/
+
+### OpenAPI Generator ###
+/appJava/.openapi-generator/
+/appJava/java-generated/
