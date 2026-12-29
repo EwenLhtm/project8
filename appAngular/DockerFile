@@ -1,8 +1,20 @@
-FROM nginx:alpine
+# Etape 1 : Construction du projet
+FROM node:20-alpine as build
 
 WORKDIR /app
 
-COPY appAngular/dist/olympic-games-starter/browser/ ./
+COPY appAngular/package*.json ./
+
+RUN npm ci
+
+COPY appAngular/ ./
+
+RUN npm run build
+
+# Etape 2: Serveur Nginx
+FROM nginx:alpine
+
+COPY --from=build /app/dist/olympic-games-starter/browser /app
 
 COPY appAngular/nginx/nginx.conf /etc/nginx/nginx.conf
 
