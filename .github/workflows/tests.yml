@@ -99,7 +99,7 @@ jobs:
       - name: Build Docker Compose images
         run: |
           docker compose build \
-            olympic-game-starter \
+            olympic-games-starter \
             workshop_openapi
 
       # 5. Publication des images sur GCR
