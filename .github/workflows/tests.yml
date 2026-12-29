@@ -1,0 +1,54 @@
+name: Tests Angular et Java
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: appAngular/package-lock.json
+
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: gradle
+      
+      - name: Setup Chrome
+        uses: browser-actions/setup-chrome@v1
+      
+      - name: Run tests
+        run: |
+          chmod +x run-tests.sh
+          ./run-tests.sh
+
+      - name: Publish JUnit reports
+        if: always()
+        uses: mikepenz/action-junit-report@v5
+        with:
+          report_paths: |
+            test-results/angular/junit.xml
+            test-results/java/TEST-*.xml
+          check_name: Test Results
+          require_tests: false
+    
+      - name: Upload reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-results
+          path: test-results/
+          if-no-files-found: warn
+          
