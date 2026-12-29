@@ -3,6 +3,7 @@ services:
     build: 
       context: ./
       dockerfile: appAngular/DockerFile
+    image: ${REGISTRY}/${IMAGE_NAME}-olympic-games-starter:${IMAGE_TAG}
     container_name: olympic-games-starter
     restart: unless-stopped
     ports:
@@ -12,6 +13,7 @@ services:
     build:
       context: ./
       dockerfile: appJava/DockerFile
+    image: ${REGISTRY}/${IMAGE_NAME}-workshop-openapi:${IMAGE_TAG}
     container_name: workshop_openapi
     restart: unless-stopped
     ports:
